@@ -29,6 +29,7 @@ CF Rating: (max. 1046)
 
 | Date      | Rating |
 |:----------|-------:|
+| October   |    983 |
 | September |    887 |
 | August    |    903 |
 | July      |    882 |
