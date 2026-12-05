@@ -36,16 +36,17 @@ CF Rating: (max. 1046)
 
 ICPC / IUPC Performance:
 
-| ICPC / IUPC | Team Name          |   Rank    |     Solved      |
-|-------------|--------------------|:---------:|:---------------:|
-| IUT 2026    | IIUSTB_ZeroBug     | 89 / 112  | 2 / ~~8 / 12~~  |
-| SUST 2026   | IIUSTB_ZeroBug     | 123 / 138 | 1 / ~~10 / 12~~ |
-| DUET 2026   | IIUSTB_ZeroBug     | 118 / 139 | 2 / ~~9 / 11~~  |
-| NDUB 2026   | IIUSTB_ZeroBug     |  61 / 86  | 2 / ~~6 / 10~~  |
-| ICPC 2025   | IIUSTB_ZeroBug     | 136 / 313 | 2 / ~~7 / 10~~  |
-| KUET 2025   | IIUSTB_Al-khwarizm | 132 / 161 | 1 / ~~8 / 11~~  |
-| ICPC 2024   | IIUSTB_Al-khwarizm | 252 / 303 |        1        |
-| BUET 2024   | IIUSTB_Silencer    | 104 / 114 | 2 / ~~7 / 12~~  |
+| ICPC / IUPC      | Team Name          |   Rank    |     Solved      |
+|------------------|--------------------|:---------:|:---------------:|
+| MU 2026 (Mirror) | IIUSTB_PyRats      | 104 / 139 | 1 / ~~6 / 11~~  |
+| IUT 2026         | IIUSTB_ZeroBug     | 89 / 112  | 2 / ~~8 / 12~~  |
+| SUST 2026        | IIUSTB_ZeroBug     | 123 / 138 | 1 / ~~10 / 12~~ |
+| DUET 2026        | IIUSTB_ZeroBug     | 118 / 139 | 2 / ~~9 / 11~~  |
+| NDUB 2026        | IIUSTB_ZeroBug     |  61 / 86  | 2 / ~~6 / 10~~  |
+| ICPC 2025        | IIUSTB_ZeroBug     | 136 / 313 | 2 / ~~7 / 10~~  |
+| KUET 2025        | IIUSTB_Al-khwarizm | 132 / 161 | 1 / ~~8 / 11~~  |
+| ICPC 2024        | IIUSTB_Al-khwarizm | 252 / 303 |        1        |
+| BUET 2024        | IIUSTB_Silencer    | 104 / 114 | 2 / ~~7 / 12~~  |
 
 ---
 
