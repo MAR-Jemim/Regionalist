@@ -29,6 +29,7 @@ CF Rating: (max. 1046)
 
 | Date      | Rating |
 |:----------|-------:|
+| November  |    926 |
 | October   |    983 |
 | September |    887 |
 | August    |    903 |
@@ -38,6 +39,7 @@ ICPC / IUPC Performance:
 
 | ICPC / IUPC      | Team Name          |   Rank    |     Solved      |
 |------------------|--------------------|:---------:|:---------------:|
+| ICPC 2026        | IIUSTB_PyRats      |     -     |      ~~~~       |
 | MU 2026 (Mirror) | IIUSTB_PyRats      | 104 / 139 | 1 / ~~6 / 11~~  |
 | IUT 2026         | IIUSTB_ZeroBug     | 89 / 112  | 2 / ~~8 / 12~~  |
 | SUST 2026        | IIUSTB_ZeroBug     | 123 / 138 | 1 / ~~10 / 12~~ |
