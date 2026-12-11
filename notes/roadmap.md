@@ -27,12 +27,12 @@ the pre-submit checklist is free rating — no new algorithms required.
 
 Tag counts from Codeforces, September 2026. This is the honest picture.
 
-- [x] Greedy (basic proofs) — 34 solves
-- [x] Implementation / brute force — 38 / 21 solves
-- [ ] **Two Pointers** — 1 solve
-- [ ] **Sliding Window** — started (CF 279B)
-- [ ] **Prefix Sum**
-- [ ] **Binary Search** — 2 solves
+- [x] Greedy (basic proofs) — 18 solves
+- [x] Implementation / brute force — 42 / 21 solves
+- [ ] **Two Pointers** — 3 solves
+- [ ] **Sliding Window** — 3 solves
+- [ ] **Prefix Sum** - 9 solves
+- [ ] **Binary Search** — 3 solves
     - [ ] Binary search on array
     - [ ] bisect_left
     - [ ] bisect_right

@@ -89,12 +89,12 @@ python3 tools/cfstats.py proBOT001
 
 September 2026:
 
-| | |
-|:--|:--|
-| Solved | 93 |
-| Submissions | 212 (**52% not accepted**) |
-| Solves rated 800 | 58 of 87 (**67%**) |
-| graphs / trees / dsu | 0 / 0 / 0 solves |
+|                      |                            |
+|:---------------------|:---------------------------|
+| Solved               | 93                         |
+| Submissions          | 212 (**52% not accepted**) |
+| Solves rated 800     | 58 of 87 (**67%**)         |
+| graphs / trees / dsu | 0 / 0 / 0 solves           |
 
 The difficulty mix is the problem. 800-rated problems are already inside what I
 can do, so they do not move rating. Practice belongs at 1000–1200 now.
