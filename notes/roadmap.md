@@ -50,7 +50,7 @@ Graphs: 0 solves. Trees: 0 solves. DSU: 0 solves. That is where 1200–1400 live
 - [x] list
 - [x] dict
 - [x] set
-- [ ] Counter
+- [x] Counter
 - [ ] defaultdict
 - [ ] deque — needed before BFS is usable (`list.pop(0)` is O(n))
 - [ ] heapq
