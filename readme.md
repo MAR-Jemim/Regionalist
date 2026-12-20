@@ -39,7 +39,7 @@ ICPC / IUPC Performance:
 
 | ICPC / IUPC      | Team Name          |   Rank    |     Solved      |
 |------------------|--------------------|:---------:|:---------------:|
-| ICPC 2026        | IIUSTB_PyRats      |     -     |      ~~~~       |
+| ICPC 2026        | IIUSTB_PyRats      | 178 / 276 | 2 / ~~8 / 11~~  |
 | MU 2026 (Mirror) | IIUSTB_PyRats      | 104 / 139 | 1 / ~~6 / 11~~  |
 | IUT 2026         | IIUSTB_ZeroBug     | 89 / 112  | 2 / ~~8 / 12~~  |
 | SUST 2026        | IIUSTB_ZeroBug     | 123 / 138 | 1 / ~~10 / 12~~ |

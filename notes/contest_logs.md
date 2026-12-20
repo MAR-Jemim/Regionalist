@@ -1,5 +1,23 @@
 ___My participation logs of contests during this journey.___
 
+# ICPC 2026 hosted by IUBAT
+Date: 19 December 2026
+Rank: 178 | Team name: IIUSTB_PyRats
+https://bapsoj.org/contests/icpc-onsite-2026/standings
+
+### G (penalty: 123)
+Category: Simple Math
+
+Lesson: Do not overthink. Think cleverly, and you need to cool down 
+your brain before solving this type of hyper easy problems. 
+
+### I (penalty: 262 | RE: 1 | WA: 5)
+
+Category: String matching.
+
+Lesson: Your code converted `ab.` to `a..`. You need to find at least
+10 types of test cases for every problem. Don't get too much overconfident.
+
 # IUT IUPC 2026
 Date: 25 July 2026
 Rank: 89 | Team name: IIUSTB_ZeroBug  
@@ -11,8 +29,8 @@ Category: Simple math
 ### L (penalty: 72)
 Category: Adhoc
 
-Lesson: You can come with so many cases, but clever 
-some cases covers a lot of them.
+Lesson: You can come with so many cases, but some clever 
+cases covers a lot of them.
 
 ### D (Misread statement)
 Category: Game theory
