@@ -36,7 +36,7 @@ Tag counts from Codeforces, September 2026. This is the honest picture.
     - [ ] Binary search on array
     - [ ] bisect_left
     - [ ] bisect_right
-    - [ ] **Binary search on the answer** ← highest value single technique at my level
+    - [ ] **Binary search on the answer** ← the highest value single technique at my level
 - [ ] Stack
 - [ ] Monotonic stack
 - [ ] **BFS** — 1 solve
